@@ -1,0 +1,32 @@
+Subject,Type,Status,Priority,Start date,Finish Date,Assignee,StatusNotes,Notes
+Staigng Delivery Folder,Task,Done,,,,,,
+Production Delivery Folder,Task,Not Started,,,,Tushar Thote,,
+Dock Container (harness),Task,In Progress,,,,,Production is current,
+Dock Container (Webapp-Zendesk),Task,In Progress,,,,,Production is current,
+Customer data import,Task,Done,,,12/24/2025,Deepak Goel,Smoke Test,
+Customer prompt addition,Task,Done,,,12/24/2025,Siddhant Vajpai,Smoke Test,
+Client Delivery – Prompts + Verifiers,Task,In Progress,,,12/25/2025,Aarunik Gupta,50 Prompts and Verifiers,
+Harness SSO Authentication,Task,Done,,,,,,
+Fully Tested Gym With UI Controls,Task,Done,,,12/25/2025,Mohit Yadav,"In progress, various stages ","Added ticket actions- Done- QA is inprogress (only place left is Org and user Detail page left)
+Site conversations- Done
+Home search Bar - Done
+Search Page - Hidden for time being"
+Security on webapp,Task,,,,12/28/2025,Adnan Fakhar,Pending,Need to follow up with devops Rajeev Bhat
+Support,Task,Done,,,,Tushar Thote,Done,
+Documentation and Videos,Task,Done,,,,,,
+Harness document and video,Task,Done,,,,,Done,
+"Webapp UI Feature list, flows and video ",Task,,,,,,Done,
+Data addition document and Video,Task,,,,,,Done,
+Quality Metrics and security Report,Task,,,,,Jorge Sandoval,?,"UI fidelity ≥ 95%.
+ Page load p99 ≤ 2 seconds.
+ API latency p99 ≤ 2 seconds.
+ Data modification p99 ≤ 2 seconds.
+ ≤ 50 concurrent agents supported.
+Data Import Guardrail validation ≤ 5 minutes.
+Prompt Extension: 10 prompts per load, ≤ 5 seconds
+
+Prompts:
+1. GT output
+2. Similartiy check
+3. Realism"
+Container deployement doc,Task,,,,,Aarunik Gupta,,Put in a drive folder and share
